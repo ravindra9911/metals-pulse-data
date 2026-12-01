@@ -1,0 +1,36 @@
+name: Daily Metals Pulse Data Sync
+
+on:
+  schedule:
+    # Runs once every day at 01:00 UTC (06:30 AM IST)
+    - cron: "0 1 * * *"
+  workflow_dispatch: # Allows manual trigger from GitHub UI
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests pandas xlrd beautifulsoup4
+
+      - name: Run daily fundamentals scraper
+        run: python scraper.py
+
+      - name: Commit updated data.json
+        run: |
+          git config --local user.email "actions@github.com"
+          git config --local user.name "Metals Pulse Bot"
+          git add data.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore: daily metals fundamentals update"
+          git push
