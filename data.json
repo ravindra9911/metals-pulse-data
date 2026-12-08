@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07 09:42 UTC",
+  "lastUpdated": "2026-12-08 11:46 UTC",
   "copper": {
     "lmeStocks": 346175,
     "lmePrevStocks": 338325,
@@ -25,7 +25,7 @@
         "value": 346175
       }
     ],
-    "lmeSpread": -68.5,
+    "lmeSpread": -69.5,
     "shfeStocks": 120000,
     "comexStocks": 89500,
     "spotTcRc": 5,
@@ -34,9 +34,9 @@
     "cftcDate": "2026-11-24",
     "cotManagedMoneyNet": 18341,
     "cotReportDate": "2026-12-01",
-    "lmeCash": 12106.5,
-    "lme3Month": 12175.0,
-    "lmeStock": 343825
+    "lmeCash": 12075.5,
+    "lme3Month": 12145.0,
+    "lmeStock": 340650
   },
   "silver": {
     "comexRegistered": 97.39,
