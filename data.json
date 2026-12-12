@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11 16:16 UTC",
+  "lastUpdated": "2026-12-12 15:30 UTC",
   "copper": {
     "lmeStocks": 346175,
     "lmePrevStocks": 338325,
@@ -25,18 +25,18 @@
         "value": 346175
       }
     ],
-    "lmeSpread": -21.0,
+    "lmeSpread": -48.5,
     "shfeStocks": 120000,
     "comexStocks": 89500,
     "spotTcRc": 5,
     "yangshanPremium": 48,
     "cftcManagedMoneyNet": 23148,
     "cftcDate": "2026-11-24",
-    "cotManagedMoneyNet": 18341,
-    "cotReportDate": "2026-12-01",
-    "lmeCash": 12270.0,
-    "lme3Month": 12291.0,
-    "lmeStock": 331075
+    "cotManagedMoneyNet": 23426,
+    "cotReportDate": "2026-12-08",
+    "lmeCash": 12007.0,
+    "lme3Month": 12055.5,
+    "lmeStock": 332850
   },
   "silver": {
     "comexRegistered": 97.39,
@@ -48,7 +48,7 @@
     "gsr": 84.3,
     "cftcManagedMoneyNet": -2763,
     "cftcDate": "2026-11-24",
-    "cotManagedMoneyNet": -1137,
-    "cotReportDate": "2026-12-01"
+    "cotManagedMoneyNet": -3400,
+    "cotReportDate": "2026-12-08"
   }
 }
